@@ -1,1 +1,1 @@
-Welcome to the Easy-UEFI wiki!
+Welcome to the WinUEFI wiki!
