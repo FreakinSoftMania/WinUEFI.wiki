@@ -1,4 +1,4 @@
-Guide how to run Easy UEFI
+Guide how to run WinUEFI
 
 ## Method 1: Run EXE
 
