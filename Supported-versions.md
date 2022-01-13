@@ -8,5 +8,5 @@ To get support and new security updates for the software, use any of these versi
 
 # Unsupported versions
 Versions before 1.4.0 will not get support and the best security.
-<v1.40 (Legacy)
+* ![Version <v1.40 (Legacy)](https://img.shields.io/badge/release-%3Cv1.4.0-blue)
 
