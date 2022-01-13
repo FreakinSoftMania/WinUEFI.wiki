@@ -1,7 +1,7 @@
 # Currently supported versions
 To get support and new security updates for the software, use any of these versions:
 
-![Latest Release](https://img.shields.io/github/v/release/FreakinSoftMania/WinUEFI)
+* ![Latest Release](https://img.shields.io/github/v/release/FreakinSoftMania/WinUEFI)
 * 1.6.0
 * 1.5.0
 * 1.4.0
