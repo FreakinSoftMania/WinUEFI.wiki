@@ -3,5 +3,5 @@ To get support and new security updates for the software, use version [![v1.6.0-
 
 # Unsupported versions
 Versions before 1.5.0 will not get support, the best security and might not work.
-* [![Version <v1.5.0 (Legacy)](https://img.shields.io/badge/release-%3Cv1.5.0-blue)](https://github.com/FreakinSoftMania/WinUEFI/releases#:~:text=WinUEFI%20v1.4.0%20(Legacy))
+* [![Version <v1.5.0 (Legacy)](https://img.shields.io/badge/release-%3Cv1.5.0-blue)](https://github.com/FreakinSoftMania/WinUEFI/releases#:~:text=Compare-,WinUEFI%20v1.4.0%20(Legacy),-Edit%20release)
 
