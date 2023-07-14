@@ -3,4 +3,4 @@ This is the guide on how to run WinUEFI.
 ## Method 1: Run EXE
 
 - Run the EXE file
-<a href=""><img src="https://i.imgur.com/qfO7SOy.png" alt="EXE"></a>
+![EXE](https://github.com/FreakinSoftMania/WinUEFI/assets/66115754/9e4894d0-52c9-4406-ba9a-e14df8be692e)
